@@ -6,7 +6,7 @@ A curated directory of property-management and proptech software for landlords, 
 
 - [Commercial Property Management (2)](#commercial-property-management)
 - [HOA & Community Management (2)](#hoa--community-management)
-- [Open Source (1)](#open-source)
+- [Open Source (2)](#open-source)
 - [Residential Property Management (9)](#residential-property-management)
 - [Short-Term & Vacation Rentals (4)](#short-term--vacation-rentals)
 - [Tenant & Landlord Apps (6)](#tenant--landlord-apps)
@@ -25,6 +25,7 @@ A curated directory of property-management and proptech software for landlords, 
 ## Open Source
 
 - [Odoo](https://www.odoo.com/) - Open source ERP with property management modules. It can be self-hosted or cloud-based. It is licensed under LGPL. ([Read more](/details/odoo.md)) `Open Source` `Self-Hosted` `API`
+- [Sokage AI Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - Free, open-source skill that drafts plain-language owner updates from a month-end export. It explains each expense line and stops when the stated totals do not tie out. It is licensed under MIT. ([Read more](/details/sokage-owner-statement-agent.md)) `Open Source` `Free` `AI-Powered`
 
 ## Residential Property Management
 
