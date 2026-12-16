@@ -54,6 +54,7 @@ A curated directory of property-management and proptech software for landlords, 
 - [Stessa](https://www.stessa.com/) - Free financial dashboard for real estate investors. It tracks income, expenses, and property performance. It is free to use. ([Read more](/details/stessa.md)) `Free Plan` `Free`
 - [TenantCloud](https://www.tenantcloud.com/) - Free and paid property management software for landlords and tenants. It supports rent payments, leasing, and accounting. A freemium model is available. ([Read more](/details/tenantcloud.md)) `Freemium` `API`
 - [Zillow Rental Manager](https://www.zillow.com/rental-manager) - Tool for listing rentals and screening tenants on Zillow. It allows landlords to collect applications and reports. It offers free and paid options. ([Read more](/details/zillow-rental-manager.md)) `Freemium`
+- [modele-quittance.fr](https://modele-quittance.fr/) - Online rent receipt (quittance de loyer) generator for French landlords: enter landlord, tenant, property, rent and charges, preview live, then download a print-ready PDF or send it by e-mail. Legally required mentions are included automatically. A free plan and a paid Pro plan are available. ([Read more](/details/modele-quittance-fr.md)) `Freemium`
 
 
 ## ™️ Legal
